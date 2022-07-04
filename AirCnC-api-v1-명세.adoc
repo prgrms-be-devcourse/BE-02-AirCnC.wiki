@@ -1,0 +1,13 @@
+= AirCnC
+:doctype: book
+:icons: font
+:source-highlighter: highlightjs
+:toc: left
+:toclevels: 2
+:sectlinks:
+:docinfo: shared-head
+
+include::api-specification/overview.adoc[]
+include::api-specification/endpoints/Member-API.adoc[]
+include::api-specification/endpoints/Room-API.adoc[]
+include::api-specification/endpoints/Trip-API.adoc[]
