@@ -1,0 +1,26 @@
+[[MEMBER-API]]
+== 회원 API
+
+:base-path: ../generated-snippets/member-controller-test
+
+'''
+=== 회원 가입
+include::{base-path}/회원가입_api/http-request.adoc[]
+include::{base-path}/회원가입_api/request-fields.adoc[]
+include::{base-path}/회원가입_api/http-response.adoc[]
+include::{base-path}/회원가입_api/response-fields.adoc[]
+'''
+
+=== 로그인
+include::{base-path}/로그인_api/http-request.adoc[]
+include::{base-path}/로그인_api/request-fields.adoc[]
+include::{base-path}/로그인_api/http-response.adoc[]
+include::{base-path}/로그인_api/response-fields.adoc[]
+'''
+
+=== 정보 조회
+include::{base-path}/정보조회_api/http-request.adoc[]
+include::{base-path}/정보조회_api/request-headers.adoc[]
+include::{base-path}/정보조회_api/http-response.adoc[]
+include::{base-path}/정보조회_api/response-fields.adoc[]
+'''

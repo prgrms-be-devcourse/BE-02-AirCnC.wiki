@@ -1,0 +1,28 @@
+|===
+|Parameter|Description
+
+|`+name+`
+|이름
+
+|`+lotAddress+`
+|지번 주소
+
+|`+roadAddress+`
+|도로명 주소
+
+|`+detailedAddress+`
+|상세 주소
+
+|`+postCode+`
+|우편 번호
+
+|`+description+`
+|설명
+
+|`+pricePerDay+`
+|1박당 가격
+
+|`+capacity+`
+|인원 수
+
+|===

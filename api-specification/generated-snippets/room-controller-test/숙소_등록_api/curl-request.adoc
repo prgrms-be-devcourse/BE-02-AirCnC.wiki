@@ -1,0 +1,15 @@
+[source,bash]
+----
+$ curl 'http://localhost:8080/api/v1/hosts/rooms' -i -X POST \
+    -H 'Content-Type: multipart/form-data;charset=UTF-8' \
+    -H 'Authorization: eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzUxMiJ9.eyJyb2xlcyI6WyJIT1NUIl0sImlzcyI6Imd1cnVkZXYiLCJpZCI6NiwiZXhwIjoxNjU2OTIzNzY4LCJpYXQiOjE2NTY5MjE5NjgsImVtYWlsIjoiaG9zdEBuYXZlci5jb20ifQ.zwBPbUJap971SOQ4apniolq9MfR5un1aSpqHKa87TxU-aUlWhV32S5ejjERUnqFrGfDGTZ2_en8y0O9R8muO5g' \
+    -F 'roomPhotosFile=@photo1.jpeg;type=image/jpeg' \
+    -F 'name=나의 숙소' \
+    -F 'lotAddress=달나라 1번지' \
+    -F 'roadAddress=달나라 1길' \
+    -F 'detailedAddress=100호' \
+    -F 'postCode=1234' \
+    -F 'description=달토끼가 사는 나의 숙소' \
+    -F 'pricePerDay=100000' \
+    -F 'capacity=2'
+----

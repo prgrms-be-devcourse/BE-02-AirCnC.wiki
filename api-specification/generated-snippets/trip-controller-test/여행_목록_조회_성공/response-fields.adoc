@@ -1,0 +1,36 @@
+|===
+|Path|Type|Description
+
+|`+trips+`
+|`+Array+`
+|여행 목록
+
+|`+trips[].id+`
+|`+Number+`
+|여행 아이디
+
+|`+trips[].checkIn+`
+|`+String+`
+|체크인 날짜
+
+|`+trips[].checkOut+`
+|`+String+`
+|체크아웃 날짜
+
+|`+trips[].totalPrice+`
+|`+Number+`
+|총 가격
+
+|`+trips[].headCount+`
+|`+Number+`
+|인원 수
+
+|`+trips[].roomId+`
+|`+Number+`
+|숙소 아이디
+
+|`+trips[].status+`
+|`+String+`
+|여행 상태
+
+|===

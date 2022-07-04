@@ -1,0 +1,14 @@
+[source,options="nowrap"]
+----
+{
+  "trips" : [ {
+    "id" : 1,
+    "checkIn" : "2022-07-04",
+    "checkOut" : "2022-07-05",
+    "totalPrice" : 100000,
+    "headCount" : 2,
+    "roomId" : 5,
+    "status" : "RESERVED"
+  } ]
+}
+----

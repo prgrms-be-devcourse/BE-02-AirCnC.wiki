@@ -1,0 +1,10 @@
+[source,bash]
+----
+$ echo '{
+  "name" : "제주도 방",
+  "description" : "이 숙소는 아주 좋은 숙소입니다",
+  "pricePerDay" : 20000
+}' | http PATCH 'http://localhost:8080/api/v1/hosts/rooms/1' \
+    'Content-Type:application/json;charset=UTF-8' \
+    'Authorization:eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzUxMiJ9.eyJyb2xlcyI6WyJIT1NUIl0sImlzcyI6Imd1cnVkZXYiLCJpZCI6MiwiZXhwIjoxNjU2OTIzNzY1LCJpYXQiOjE2NTY5MjE5NjUsImVtYWlsIjoiaG9zdEBuYXZlci5jb20ifQ.wz_ybNX30eUkx33n0kY863g-eKa1da6NL8grtcOR8rcuSbKl8mEQmKD4G1OmlQE0zNe4Dvf0w3T0Y9Bt-EOYNw'
+----

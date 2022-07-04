@@ -1,0 +1,8 @@
+.+/api/v1/trips/{tripId}+
+|===
+|Parameter|Description
+
+|`+tripId+`
+|여행 아이디
+
+|===

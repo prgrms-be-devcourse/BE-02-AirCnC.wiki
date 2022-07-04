@@ -1,0 +1,13 @@
+[source,options="nowrap"]
+----
+{
+  "trip" : {
+    "guestId" : 7,
+    "roomId" : 4,
+    "checkIn" : "2022-07-04",
+    "checkOut" : "2022-07-05",
+    "totalPrice" : 100000,
+    "headCount" : 2
+  }
+}
+----

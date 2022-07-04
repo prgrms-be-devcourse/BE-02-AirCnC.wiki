@@ -1,0 +1,14 @@
+[source,bash]
+----
+$ http --multipart POST 'http://localhost:8080/api/v1/hosts/rooms' \
+    'roomPhotosFile'@'photo1.jpeg' \
+    'Authorization:eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzUxMiJ9.eyJyb2xlcyI6WyJIT1NUIl0sImlzcyI6Imd1cnVkZXYiLCJpZCI6NiwiZXhwIjoxNjU2OTIzNzY4LCJpYXQiOjE2NTY5MjE5NjgsImVtYWlsIjoiaG9zdEBuYXZlci5jb20ifQ.zwBPbUJap971SOQ4apniolq9MfR5un1aSpqHKa87TxU-aUlWhV32S5ejjERUnqFrGfDGTZ2_en8y0O9R8muO5g' \
+    'name=나의 숙소' \
+    'lotAddress=달나라 1번지' \
+    'roadAddress=달나라 1길' \
+    'detailedAddress=100호' \
+    'postCode=1234' \
+    'description=달토끼가 사는 나의 숙소' \
+    'pricePerDay=100000' \
+    'capacity=2'
+----

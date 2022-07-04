@@ -1,0 +1,8 @@
+[source,http,options="nowrap"]
+----
+GET /api/v1/trips HTTP/1.1
+Content-Type: application/json;charset=UTF-8
+Authorization: eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzUxMiJ9.eyJyb2xlcyI6WyJHVUVTVCJdLCJpc3MiOiJndXJ1ZGV2IiwiaWQiOjksImV4cCI6MTY1NjkyMzc3MCwiaWF0IjoxNjU2OTIxOTcwLCJlbWFpbCI6Imd1ZXN0QG5hdmVyLmNvbSJ9.1vxAJ9CvCA1reo-hzwwcgcjhD0nfg9jvpZn54XPpDv8DRY8ewtRn2SKH0qJaiWL02HnqBrHrz_s6m9z0VBk46A
+Host: localhost:8080
+
+----

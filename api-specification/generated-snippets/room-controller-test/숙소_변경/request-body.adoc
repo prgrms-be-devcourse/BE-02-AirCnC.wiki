@@ -1,0 +1,8 @@
+[source,options="nowrap"]
+----
+{
+  "name" : "제주도 방",
+  "description" : "이 숙소는 아주 좋은 숙소입니다",
+  "pricePerDay" : 20000
+}
+----

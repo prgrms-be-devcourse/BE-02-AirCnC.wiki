@@ -1,0 +1,13 @@
+[source,options="nowrap"]
+----
+{
+  "member" : {
+    "email" : "seunghan@gamil.com",
+    "password" : "pass12343",
+    "name" : "seunghan",
+    "birthDate" : "1998-04-21",
+    "phoneNumber" : "010-1234-5678",
+    "role" : "GUEST"
+  }
+}
+----

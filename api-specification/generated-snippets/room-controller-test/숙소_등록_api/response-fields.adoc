@@ -1,0 +1,32 @@
+|===
+|Path|Type|Description
+
+|`+room.id+`
+|`+Number+`
+|숙소 아이디
+
+|`+room.name+`
+|`+String+`
+|이름
+
+|`+room.address+`
+|`+String+`
+|주소
+
+|`+room.description+`
+|`+String+`
+|설명
+
+|`+room.pricePerDay+`
+|`+Number+`
+|1박당 가격
+
+|`+room.capacity+`
+|`+Number+`
+|인원 수
+
+|`+room.fileNames+`
+|`+Array+`
+|등록한 파일의 이름
+
+|===

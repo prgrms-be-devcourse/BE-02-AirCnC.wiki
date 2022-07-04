@@ -1,0 +1,24 @@
+[source,http,options="nowrap"]
+----
+HTTP/1.1 200 OK
+Content-Type: application/json;charset=UTF-8
+Content-Length: 445
+
+{
+  "trip" : {
+    "id" : 3,
+    "checkIn" : "2022-07-04",
+    "checkOut" : "2022-07-05",
+    "totalPrice" : 100000,
+    "headCount" : 2,
+    "status" : "RESERVED",
+    "room" : {
+      "id" : 7,
+      "name" : "나의 숙소",
+      "address" : "달나라 1길 100호",
+      "hostName" : "호스트",
+      "fileNames" : [ "https://s3.ap-northeast-2.amazonaws.com/dev-aircnc/room-photos/bdf0eef4-d88a-4969-9db8-5c1f174f9214.jpeg" ]
+    }
+  }
+}
+----

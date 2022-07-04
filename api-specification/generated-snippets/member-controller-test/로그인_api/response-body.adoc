@@ -1,0 +1,12 @@
+[source,options="nowrap"]
+----
+{
+  "member" : {
+    "id" : 23,
+    "email" : "seunghan@gamil.com",
+    "name" : "seunghan",
+    "role" : "GUEST",
+    "token" : "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzUxMiJ9.eyJyb2xlcyI6WyJHVUVTVCJdLCJpc3MiOiJndXJ1ZGV2IiwiaWQiOjIzLCJleHAiOjE2NTY5MjM3NzIsImlhdCI6MTY1NjkyMTk3MiwiZW1haWwiOiJzZXVuZ2hhbkBnYW1pbC5jb20ifQ.tuMmH9J5I8XMmeNB2o5O7jxdtfkVCGcKiG4Nv4GTgUI0-blQ8SwrOqvHh1ebjjb-6ntjNEuHCkWiVBoV1FMzMA"
+  }
+}
+----

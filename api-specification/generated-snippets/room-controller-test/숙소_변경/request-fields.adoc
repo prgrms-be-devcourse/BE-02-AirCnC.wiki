@@ -1,0 +1,16 @@
+|===
+|Path|Type|Description
+
+|`+name+`
+|`+String+`
+|이름
+
+|`+description+`
+|`+String+`
+|설명
+
+|`+pricePerDay+`
+|`+Number+`
+|1박당 가격
+
+|===

@@ -1,0 +1,32 @@
+|===
+|Path|Type|Description
+
+|`+trip.id+`
+|`+Number+`
+|여행 아이디
+
+|`+trip.checkIn+`
+|`+String+`
+|체크인 날짜
+
+|`+trip.checkOut+`
+|`+String+`
+|체크아웃 날짜
+
+|`+trip.totalPrice+`
+|`+Number+`
+|총 가격
+
+|`+trip.headCount+`
+|`+Number+`
+|인원 수
+
+|`+trip.status+`
+|`+String+`
+|여행 상태 (항상 CANCELLED)
+
+|`+trip.roomId+`
+|`+Number+`
+|숙소 아이디
+
+|===

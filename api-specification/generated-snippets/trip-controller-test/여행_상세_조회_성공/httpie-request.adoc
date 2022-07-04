@@ -1,0 +1,6 @@
+[source,bash]
+----
+$ http GET 'http://localhost:8080/api/v1/trips/3' \
+    'Content-Type:application/json;charset=UTF-8' \
+    'Authorization:eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzUxMiJ9.eyJyb2xlcyI6WyJHVUVTVCJdLCJpc3MiOiJndXJ1ZGV2IiwiaWQiOjEzLCJleHAiOjE2NTY5MjM3NzEsImlhdCI6MTY1NjkyMTk3MSwiZW1haWwiOiJndWVzdEBuYXZlci5jb20ifQ.EXw4Xf2ktVbFx57z7CYDj1T3pmT4B2zRipvH-0OKfIO2IhLMjGwIaPcfXdnKGd6fvHcCL6jNVqHNRP5gQKhKkQ'
+----

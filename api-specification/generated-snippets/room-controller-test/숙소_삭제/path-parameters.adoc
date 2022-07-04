@@ -1,0 +1,8 @@
+.+/api/v1/hosts/rooms/{roomId}+
+|===
+|Parameter|Description
+
+|`+roomId+`
+|숙소 아이디
+
+|===

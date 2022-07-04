@@ -1,0 +1,7 @@
+|===
+|Part|Description
+
+|`+roomPhotosFile+`
+|숙소 사진
+
+|===

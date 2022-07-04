@@ -1,0 +1,8 @@
+[source,http,options="nowrap"]
+----
+POST /api/v1/trips/2/cancel HTTP/1.1
+Content-Type: application/json;charset=UTF-8
+Authorization: eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzUxMiJ9.eyJyb2xlcyI6WyJHVUVTVCJdLCJpc3MiOiJndXJ1ZGV2IiwiaWQiOjExLCJleHAiOjE2NTY5MjM3NzAsImlhdCI6MTY1NjkyMTk3MCwiZW1haWwiOiJndWVzdEBuYXZlci5jb20ifQ.R6ZQEz7Ez20A-76x9rIXERvE1NSzM0bkD7vcqtgPY2-OXwQ5peqC8sIDDSSHZ55qFEsejIk-IN2-v4rkdDffbw
+Host: localhost:8080
+
+----

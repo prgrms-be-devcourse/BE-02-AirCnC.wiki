@@ -1,0 +1,17 @@
+[source,http,options="nowrap"]
+----
+HTTP/1.1 201 Created
+Content-Type: application/json;charset=UTF-8
+Content-Length: 165
+
+{
+  "trip" : {
+    "guestId" : 7,
+    "roomId" : 4,
+    "checkIn" : "2022-07-04",
+    "checkOut" : "2022-07-05",
+    "totalPrice" : 100000,
+    "headCount" : 2
+  }
+}
+----

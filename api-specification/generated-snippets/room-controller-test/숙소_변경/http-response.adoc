@@ -1,0 +1,18 @@
+[source,http,options="nowrap"]
+----
+HTTP/1.1 200 OK
+Content-Type: application/json;charset=UTF-8
+Content-Length: 348
+
+{
+  "room" : {
+    "id" : 1,
+    "name" : "제주도 방",
+    "address" : "달나라 1길 100호",
+    "description" : "이 숙소는 아주 좋은 숙소입니다",
+    "pricePerDay" : 20000,
+    "capacity" : 2,
+    "fileNames" : [ "https://s3.ap-northeast-2.amazonaws.com/dev-aircnc/room-photos/c3efe00e-4943-487c-a82a-beea157c7fb3.jpeg" ]
+  }
+}
+----

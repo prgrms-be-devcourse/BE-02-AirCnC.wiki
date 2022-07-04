@@ -1,0 +1,14 @@
+[source,http,options="nowrap"]
+----
+POST /api/v1/login HTTP/1.1
+Content-Type: application/json;charset=UTF-8
+Content-Length: 87
+Host: localhost:8080
+
+{
+  "member" : {
+    "email" : "seunghan@gamil.com",
+    "password" : "pass12343"
+  }
+}
+----

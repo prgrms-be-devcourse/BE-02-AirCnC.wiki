@@ -1,0 +1,12 @@
+|===
+|Path|Type|Description
+
+|`+member.email+`
+|`+String+`
+|이메일
+
+|`+member.password+`
+|`+String+`
+|비밀번호
+
+|===

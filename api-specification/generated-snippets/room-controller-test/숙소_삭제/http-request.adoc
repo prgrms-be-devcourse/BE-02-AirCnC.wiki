@@ -1,0 +1,7 @@
+[source,http,options="nowrap"]
+----
+DELETE /api/v1/hosts/rooms/2 HTTP/1.1
+Authorization: eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzUxMiJ9.eyJyb2xlcyI6WyJIT1NUIl0sImlzcyI6Imd1cnVkZXYiLCJpZCI6NCwiZXhwIjoxNjU2OTIzNzY3LCJpYXQiOjE2NTY5MjE5NjcsImVtYWlsIjoiaG9zdEBuYXZlci5jb20ifQ.-BsYbwEHVwylSqcvN6xpi4DPoJ2_P5VKthIGpqrYxpl5wWowsVOKIYucuVcm7DF5BbNmQCKm8EtQHwpsyFnKlg
+Host: localhost:8080
+
+----

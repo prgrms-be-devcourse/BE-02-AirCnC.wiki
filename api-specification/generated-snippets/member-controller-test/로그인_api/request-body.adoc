@@ -1,0 +1,9 @@
+[source,options="nowrap"]
+----
+{
+  "member" : {
+    "email" : "seunghan@gamil.com",
+    "password" : "pass12343"
+  }
+}
+----

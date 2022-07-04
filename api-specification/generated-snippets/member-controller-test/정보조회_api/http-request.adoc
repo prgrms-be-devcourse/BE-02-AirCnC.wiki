@@ -1,0 +1,7 @@
+[source,http,options="nowrap"]
+----
+GET /api/v1/me HTTP/1.1
+Authorization: eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzUxMiJ9.eyJyb2xlcyI6WyJHVUVTVCJdLCJpc3MiOiJndXJ1ZGV2IiwiaWQiOjIwLCJleHAiOjE2NTY5MjM3NzIsImlhdCI6MTY1NjkyMTk3MiwiZW1haWwiOiJzZXVuZ2hhbkBnYW1pbC5jb20ifQ.sJcQmkigktSOA1uUyzxyuRMH5mU9ol7gjgvxN1PRaFA8XdYEEyfJlvKMPlvDIRMjhfTGKEdEwxnP4GdZPnS6oA
+Host: localhost:8080
+
+----
