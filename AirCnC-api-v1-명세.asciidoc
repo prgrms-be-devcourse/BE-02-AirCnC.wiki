@@ -437,6 +437,83 @@ HTTP/1.1 204 No Content
 ----
 '''
 
+[[ROOM-API]]
+== 숙소 API
+
+=== 숙소 목록 조회
+
+
+
+=== 숙소 상세 조회
+
+[source,http,options="nowrap"]
+----
+GET /api/v1/rooms/8 HTTP/1.1
+Host: localhost:8080
+
+---- 
+
+.+/api/v1/rooms/{roomId}+
+|===
+|Parameter|Description
+
+|`+roomId+`
+|숙소 아이디
+
+|===
+
+[source,http,options="nowrap"]
+----
+HTTP/1.1 200 OK
+Content-Type: application/json;charset=UTF-8
+Content-Length: 419
+
+{
+  "room" : {
+    "name" : "나의 숙소",
+    "address" : "달나라 1길 100호",
+    "pricePerDay" : 100000,
+    "capacity" : 2,
+    "unAvailableDays" : [ "2022-07-06", "2022-07-07", "2022-07-08", "2022-07-10" ],
+    "description" : "달토끼가 사는 나의 숙소",
+    "photoUrls" : [ "https://s3.ap-northeast-2.amazonaws.com/dev-aircnc/room-photos/0438b5cf-36fd-461f-9a59-690a3fe2772e.jpeg" ]
+  }
+}
+----
+
+|===
+|Path|Type|Description
+
+|`+room.name+`
+|`+String+`
+|숙소 이름
+
+|`+room.address+`
+|`+String+`
+|숙소 주소
+
+|`+room.pricePerDay+`
+|`+Number+`
+|1박당 가격
+
+|`+room.capacity+`
+|`+Number+`
+|허용 인원 수
+
+|`+room.unAvailableDays+`
+|`+Array+`
+|이용 불가능 일자 목록
+
+|`+room.description+`
+|`+String+`
+|설명
+
+|`+room.photoUrls+`
+|`+Array+`
+|숙소 사진의 파일 이름 목록
+
+|===
+
 [[TRIP-API]]
 == 여행 API
 
